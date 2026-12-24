@@ -19,8 +19,8 @@ A Power BI dashboard that shows which employees leave the company and why.
 
 Red bars show groups with attrition above the company average.
 
-![Overview page](images/1.png)
-![Why employees leave page](images/2.png)
+![Overview page](Images/1.png)
+![Why employees leave page](Images/2.png)
 
 ## Key findings
 
