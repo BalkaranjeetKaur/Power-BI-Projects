@@ -6,9 +6,6 @@ A Power BI dashboard that tracks calls, answer rate, waiting time and customer s
 **Data:** 5,000 calls from January to March 2021, from the PwC Switzerland Power BI job simulation ([source](https://github.com/Jayanthkulal/Power-BI-project-Call-Centre-Trends))
 
 
-
-
-
 ## Dashboard
 
 | Page | What it shows |
@@ -16,8 +13,6 @@ A Power BI dashboard that tracks calls, answer rate, waiting time and customer s
 | Overview | 5 KPI cards, calls per day, calls by hour, topic and weekday |
 | Agents | A summary table for each agent, plus satisfaction and answer time by agent |
 
-![Overview page](Images/page1_overview.png)
-![Agents page](Images/page2_agents.png)
 
 ## Preview
 
