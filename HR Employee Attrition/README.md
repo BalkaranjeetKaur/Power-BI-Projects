@@ -29,8 +29,3 @@ Red bars show groups with attrition above the company average.
 - **Young employees (18-25)** have the highest attrition rate (35.8%).
 - **Sales Representatives** leave the most (39.8%) of all job roles.
 - Employees in their **first 2 years** leave the most (29.8%).
-
-## How to open
-
-1. Open `HR_Attrition_Dashboard.pbit` in Power BI Desktop.
-2. When asked, paste the full path of `hr_attrition.csv` and click **Load**.
